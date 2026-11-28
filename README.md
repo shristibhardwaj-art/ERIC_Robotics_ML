@@ -100,5 +100,5 @@ before running the fine-tuning script.
 ## Contact
 
 Name: Srishti Bhardwaj
-Phone: [Add phone number]
+Phone: 8756079796
 Email: shristi.bhardwaj@adypu.edu.in
