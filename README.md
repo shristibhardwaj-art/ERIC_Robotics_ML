@@ -54,6 +54,7 @@ These values require camera calibration for accurate results.
 Measured baseline results using YOLO11n:
 
 | Device | FPS |
+|---|---:|
 | CPU | 8.87 |
 | GPU | 52.80 |
 
