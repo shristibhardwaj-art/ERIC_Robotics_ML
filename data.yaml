@@ -1,0 +1,10 @@
+path: ./dataset
+train: images/train
+val: images/val
+
+nc: 3
+
+names:
+  0: cone
+  1: barrier
+  2: stop_sign
